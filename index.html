@@ -42,12 +42,21 @@
 
         <main>
             <section id="accueil" class="hero-section">
+                <div class="hero-bg" aria-hidden="true">
+                    <span class="blob blob-1"></span>
+                    <span class="blob blob-2"></span>
+                    <span class="blob blob-3"></span>
+                </div>
+
                 <div class="container">
                     <div class="row align-items-center min-vh-100 g-5 py-5">
                         <div class="col-lg-7">
                             <p class="eyebrow">Bonjour, je suis</p>
-                            <h1 class="hero-title-main">Mouhamed Lamine Cissé Diop</h1>
-                            <p class="hero-role">Software Engineer · Backend &amp; API REST</p>
+                            <h1 class="hero-title-main text-gradient">Mouhamed Lamine Cissé Diop</h1>
+                            <p class="hero-role">
+                                <span class="visually-hidden">Software Engineer · Backend &amp; API REST</span>
+                                <span class="typed" aria-hidden="true" data-phrases="Software Engineer|Backend &amp; API REST|CI/CD &amp; qualité du code">Software Engineer</span><span class="typed-cursor" aria-hidden="true"></span>
+                            </p>
                             <p class="hero-description">
                                 Diplômé d’un Master en Gestion de Données et Ingénierie Logicielle, je conçois des API REST
                                 et des applications backend fiables, testées et faciles à faire évoluer, avec Python/Django
@@ -370,38 +379,56 @@
                         <h2>Parcours</h2>
                     </div>
 
-                    <div class="timeline">
-                        <article class="timeline-item">
-                            <p class="timeline-date">Sept. 2026 - aujourd’hui</p>
-                            <h3>Ingénieur Logiciel Stagiaire (ITSM) - GSIE Technology</h3>
-                            <p>
-                                Dakar, à distance. Mise en place de GLPI pour remplacer le suivi des incidents sur fichier Excel par une solution centralisée et traçable. Analyse des besoins et étude de faisabilité validées par l’encadrant. Formation à Interco, plateforme d’interconnexion entre institutions financières et opérateurs mobiles.
-                            </p>
-                        </article>
+                    <div class="row g-4 g-lg-5">
+                        <div class="col-lg-6">
+                            <h3 class="journey-title"><i class="bi bi-briefcase" aria-hidden="true"></i> Expérience</h3>
 
-                        <article class="timeline-item">
-                            <p class="timeline-date">Juil. 2025 - sept. 2025</p>
-                            <h3>Développeur Web Stagiaire - Centre de Calcul Ousmane Seck (UGB)</h3>
-                            <p>
-                                Saint-Louis. Refonte de la plateforme « Opportunités », réseau professionnel de l’UGB, et contribution à la plateforme de suivi des diplômés.
-                            </p>
-                        </article>
+                            <ol class="journey">
+                                <li class="journey-item is-current">
+                                    <span class="journey-date">Sept. 2026 - aujourd’hui</span>
+                                    <h4>Ingénieur Logiciel Stagiaire (ITSM)</h4>
+                                    <p class="journey-org">GSIE Technology <span>· Dakar · À distance</span></p>
+                                    <p>
+                                        Mise en place de GLPI pour remplacer le suivi des incidents sur fichier Excel par une
+                                        solution centralisée et traçable. Analyse des besoins et étude de faisabilité validées
+                                        par l’encadrant. Formation à Interco, plateforme d’interconnexion entre institutions
+                                        financières et opérateurs mobiles.
+                                    </p>
+                                </li>
 
-                        <article class="timeline-item">
-                            <p class="timeline-date">2023 - 2025</p>
-                            <h3>Master en Gestion de Données et Ingénierie Logicielle (GDIL)</h3>
-                            <p>
-                                Université Gaston Berger de Saint-Louis. Mémoire : « Échantillonnage de requêtes fréquentes dans les bases de données multidimensionnelles », soutenu en novembre 2026.
-                            </p>
-                        </article>
+                                <li class="journey-item">
+                                    <span class="journey-date">Juil. 2025 - sept. 2025</span>
+                                    <h4>Développeur Web Stagiaire</h4>
+                                    <p class="journey-org">Centre de Calcul Ousmane Seck (UGB) <span>· Saint-Louis</span></p>
+                                    <p>
+                                        Refonte de la plateforme « Opportunités », réseau professionnel de l’UGB, et contribution
+                                        à la plateforme de suivi des diplômés.
+                                    </p>
+                                </li>
+                            </ol>
+                        </div>
 
-                        <article class="timeline-item">
-                            <p class="timeline-date">2019 - 2023</p>
-                            <h3>Licence en Systèmes d’Information</h3>
-                            <p>
-                                Université Gaston Berger de Saint-Louis.
-                            </p>
-                        </article>
+                        <div class="col-lg-6">
+                            <h3 class="journey-title"><i class="bi bi-mortarboard" aria-hidden="true"></i> Formation</h3>
+
+                            <ol class="journey">
+                                <li class="journey-item">
+                                    <span class="journey-date">2023 - 2025</span>
+                                    <h4>Master en Gestion de Données et Ingénierie Logicielle (GDIL)</h4>
+                                    <p class="journey-org">Université Gaston Berger <span>· Saint-Louis</span></p>
+                                    <p class="journey-note">
+                                        <strong>Mémoire :</strong> « Échantillonnage de requêtes fréquentes dans les bases de
+                                        données multidimensionnelles », soutenu en novembre 2026.
+                                    </p>
+                                </li>
+
+                                <li class="journey-item">
+                                    <span class="journey-date">2019 - 2023</span>
+                                    <h4>Licence en Systèmes d’Information</h4>
+                                    <p class="journey-org">Université Gaston Berger <span>· Saint-Louis</span></p>
+                                </li>
+                            </ol>
+                        </div>
                     </div>
                 </div>
             </section>
